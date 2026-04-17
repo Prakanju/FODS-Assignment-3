@@ -1,0 +1,5 @@
+Round,Operation,Numbers Used,Result
+1,Addition,"[7, 6, 3, 5]",21
+1,Subtraction,"[7, 6, 3, 5]",-7
+1,Multiplication,"[7, 6, 3, 5]",630
+1,Division,"[7, 6, 3, 5]",1.1667

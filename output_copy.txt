@@ -1,0 +1,14 @@
+The old computer hummed in the corner of the dusty shop. 
+Every morning, the shopkeeper would flip the switch and wait.
+Sometimes it worked. Sometimes it didn't.
+That was the nature of old machines.
+
+A young boy walked in one autumn afternoon.
+His eyes landed on the flickering screen.
+"What does it do?" he asked.
+"Everything," the old man replied. "If you know how to ask."
+
+The boy stayed until sunset, learning his first commands.
+LINE 10, 20, 30 - PRINT "HELLO"
+It wasn't much. But it was a start.
+The beginning of everything.
